@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="2026.12.09（三）高雄仁武｜聯盟動物醫院眼科實作課：議程、講師、下午分組、飲料與聚餐登記">
+<meta property="og:title" content="聯盟動物醫院眼科實作課 2026.12.09">
+<meta property="og:description" content="眼科設備原理／病例分享／分組實作｜高雄市仁武區鳳仁路231號（三樓會議室）">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>聯盟眼科實作課 2026.12.09</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+/* Layout: 酒紅色課程海報抬頭 + 單欄閱讀流，每段一張「議程單」；下午分組用站別 × 時段矩陣 */
+:root{
+  --paper:#faf6f5; --surface:#ffffff; --tint:#f3e5e7; --ink:#2b1d20; --muted:#76646a; --line:#e7d9dc;
+  --wine:#7a1d31; --wine-ink:#7a1d31; --band:#5a1424; --band-fg:#fbeff1; --band-muted:#e4bcc5; --gold:#c08a2e;
+  --ok:#2f7a4f; --warn:#a2611a;
+  --display:"Noto Serif TC","Songti TC",serif;
+  --body:"Noto Sans TC","PingFang TC","Heiti TC",system-ui,sans-serif;
+  --r:14px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#171012; --surface:#21171a; --tint:#2f1d22; --ink:#f3e9eb; --muted:#b8a3a9; --line:#3a2a2f;
+  --wine:#c9566d; --wine-ink:#eba3b1; --band:#3e0d18; --band-fg:#fbeff1; --band-muted:#d9a9b4; --gold:#e0b25c;
+  --ok:#6cc495; --warn:#e3a55c; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --paper:#171012; --surface:#21171a; --tint:#2f1d22; --ink:#f3e9eb; --muted:#b8a3a9; --line:#3a2a2f;
+  --wine:#c9566d; --wine-ink:#eba3b1; --band:#3e0d18; --band-fg:#fbeff1; --band-muted:#d9a9b4; --gold:#e0b25c;
+  --ok:#6cc495; --warn:#e3a55c; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.7 var(--body);font-variant-numeric:tabular-nums}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;margin:0}
+a{color:var(--wine-ink)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* masthead */
+.top{background:var(--surface);border-bottom:4px solid var(--wine)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-block:14px;gap:12px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;line-height:1.2}
+.brand b{font:900 20px/1.2 var(--display);color:var(--wine-ink);letter-spacing:2px}
+.brand small{font-size:11px;letter-spacing:2.5px;color:var(--muted)}
+.days{font-size:14px;color:var(--muted)}
+.days b{color:var(--wine-ink);font-size:20px}
+.hero{background:var(--band);color:var(--band-fg);position:relative;overflow:hidden}
+.hero .wrap{padding-block:34px 30px;position:relative;z-index:1}
+.hero .meta{font-size:17px;color:var(--band-muted);display:flex;flex-wrap:wrap;gap:4px 14px}
+.hero .meta b{color:var(--band-fg);font-size:20px}
+.hero h1{font:900 clamp(32px,6.4vw,58px)/1.15 var(--display);letter-spacing:3px;margin:10px 0 12px}
+.hero .tags{color:var(--band-muted);font-size:17px;letter-spacing:2px}
+.eye{position:absolute;right:-40px;top:50%;transform:translateY(-50%);width:340px;height:340px;opacity:.55;z-index:0}
+@media (max-width:640px){.eye{width:220px;height:220px;right:-70px;opacity:.3}}
+
+nav.toc{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--paper);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
+nav.toc a{flex:none;text-decoration:none;color:var(--muted);font-size:15px;padding:6px 12px;border-radius:999px;white-space:nowrap}
+nav.toc a:hover{background:var(--tint);color:var(--wine-ink)}
+
+section{padding-block:40px 8px;scroll-margin-top:56px}
+.sec-h{display:flex;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.sec-h .no{background:var(--wine);color:#fff;font-weight:700;font-size:14px;border-radius:8px;padding:2px 10px}
+.sec-h h2{font:900 26px/1.3 var(--display);color:var(--wine-ink);letter-spacing:1px}
+.sec-h .aside{margin-left:auto;color:var(--muted);font-size:14px}
+.lead{color:var(--muted);margin:-6px 0 16px;max-width:65ch}
+
+.sheet{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.row{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 22px;border-top:1px solid var(--line);align-items:center}
+.row:first-child{border-top:0}
+.row .t{font-weight:700;color:var(--wine-ink);font-size:17px}
+.row .w{min-width:0}
+.row .w b{display:block;font-size:18px}
+.row .w span{color:var(--muted);font-size:15px}
+.row.hi{background:var(--tint)}
+.row.soft .w b{font-weight:500;color:var(--muted)}
+.pm{margin-top:14px;background:var(--band);color:var(--band-fg);border-radius:var(--r);display:grid;grid-template-columns:150px 1fr;gap:16px;padding:22px}
+.pm .t{font-weight:700;font-size:20px;color:var(--band-fg)}
+.pm b{font:900 24px/1.3 var(--display);display:block}
+.pm span{color:var(--band-muted)}
+@media (max-width:600px){.row,.pm{grid-template-columns:1fr;gap:2px}}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;border:1px solid currentColor;color:var(--warn);margin-left:6px;vertical-align:2px}
+
+/* speakers */
+.lead-card{display:grid;grid-template-columns:auto 1fr;gap:22px;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.badge{display:inline-block;background:var(--tint);color:var(--wine-ink);font-weight:700;font-size:14px;border-radius:8px;padding:2px 12px}
+.lead-card h3{font:900 34px/1.2 var(--display);margin:8px 0}
+.lead-card h3 small{font:700 17px var(--body);color:var(--wine-ink);margin-left:6px}
+.lead-card ul{margin:0;padding:0;list-style:none;color:var(--muted);font-size:15px}
+.lead-card .topic{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.monogram{width:96px;height:96px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font:900 40px var(--display)}
+@media (max-width:600px){.lead-card{grid-template-columns:1fr}.monogram{width:64px;height:64px;font-size:28px}}
+.cases{display:grid;gap:10px;margin-top:12px}
+.case{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:18px 22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.case h4{margin:0;font:900 22px/1.3 var(--display)}
+.case .k{color:var(--wine-ink);font-size:14px}
+.case .q b{display:block;font-size:17px}
+.case .q span{color:var(--muted);font-size:15px}
+@media (max-width:600px){.case{grid-template-columns:1fr;gap:4px}}
+
+/* stations */
+.stations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.stations{grid-template-columns:1fr}}
+.st{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.st .n{font:900 15px var(--body);color:var(--wine-ink);letter-spacing:1px}
+.st h3{font:900 22px/1.3 var(--display)}
+.st p{margin:0;color:var(--muted);font-size:15px}
+.st .tas{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);font-size:15px}
+.st .tas b{color:var(--wine-ink)}
+.grid-wrap{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+table.rot{border-collapse:collapse;width:100%;min-width:620px;font-size:15px}
+.rot th,.rot td{padding:10px 12px;border-top:1px solid var(--line);text-align:left;vertical-align:middle}
+.rot thead th{border-top:0;color:var(--muted);font-weight:500;font-size:13px;letter-spacing:1px}
+.rot td.time{font-weight:700;color:var(--wine-ink);white-space:nowrap}
+.rot tr.band td{background:var(--tint);color:var(--ink);font-weight:500}
+.rot tr.sess td{background:var(--band);color:var(--band-fg);font-weight:700;letter-spacing:1px}
+.g{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;font-weight:900;color:#fff;margin-right:6px}
+.gA{background:#7a1d31}.gB{background:#2f5d7a}.gC{background:#8a6a1f}
+.pet{color:var(--muted);font-size:13px}
+.groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:4px}
+@media (max-width:760px){.groups{grid-template-columns:1fr}}
+.grp{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px}
+.grp .g{flex:none;margin-top:2px}
+.grp b{display:block}
+.grp span:not(.g){color:var(--muted);font-size:15px}
+.rules{margin-top:14px;display:grid;gap:6px;padding:16px 20px;border-left:4px solid var(--gold);background:var(--surface);border-radius:0 var(--r) var(--r) 0}
+.rules b{color:var(--wine-ink)}
+
+/* pets */
+.pets{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.pc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:2px}
+.pc .nm{font:900 24px/1.3 var(--display)}
+.pc .age{color:var(--muted);font-size:14px}
+.pc .slot{margin-top:6px;font-size:13px;font-weight:700;color:var(--wine-ink)}
+.paw{width:22px;height:22px;color:var(--gold)}
+
+/* form */
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;min-width:0}
+.card h3{font:900 20px/1.3 var(--display);margin-bottom:8px}
+form{display:grid;gap:12px}
+label{display:grid;gap:4px;font-size:14px;color:var(--muted);font-weight:500}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:9px 12px;width:100%}
+.f3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media (max-width:480px){.f3{grid-template-columns:1fr}}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--ink);cursor:pointer;background:var(--paper)}
+.seg input{width:auto;accent-color:var(--wine)}
+button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:11px 18px;background:var(--wine);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--wine-ink);border:1px solid var(--wine);padding:7px 14px;font-size:14px}
+button:disabled{opacity:.55;cursor:default}
+.status{font-size:14px;color:var(--muted);min-height:1.4em}
+.status.ok{color:var(--ok)} .status.err{color:var(--warn)}
+.tally{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.tally li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding-bottom:4px;font-size:15px}
+.tally li b{color:var(--wine-ink)}
+.big{display:flex;gap:18px;margin-bottom:12px}
+.big div{font-size:13px;color:var(--muted)}
+.big b{display:block;font:900 30px/1.1 var(--display);color:var(--wine-ink)}
+.admin{margin-top:14px}
+.admin table{border-collapse:collapse;width:100%;font-size:14px;min-width:560px}
+.admin th,.admin td{padding:7px 8px;border-top:1px solid var(--line);text-align:left}
+.empty{color:var(--muted);font-size:15px}
+
+.plan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:640px){.plan{grid-template-columns:1fr}}
+.plan .card p{margin:4px 0;color:var(--muted);font-size:15px}
+.plan .card p b{color:var(--ink)}
+
+.check{columns:2 220px;margin:0;padding-left:20px;color:var(--ink)}
+.check li{break-inside:avoid;margin-bottom:4px}
+.check small{color:var(--muted)}
+
+.mats{display:grid;gap:10px}
+.mat{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:14px 20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.mat b{display:block}
+.mat span{color:var(--muted);font-size:14px}
+.soon{font-size:13px;color:var(--muted);border:1px dashed var(--line);border-radius:999px;padding:3px 12px;white-space:nowrap}
+
+footer{margin-top:48px;padding-block:28px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (prefers-reduced-motion:no-preference){.eye circle.spin{transform-origin:170px 170px;animation:spin 60s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+</style>
+
+<header class="top"><div class="wrap">
+  <div class="brand"><b>聯盟獸醫教育中心</b><small>EDUCATION CENTER</small></div>
+  <div class="days" id="days">2026.12.09（三）</div>
+</div></header>
+
+<div class="hero">
+  <svg class="eye" viewBox="0 0 340 340" aria-hidden="true">
+    <g fill="none" stroke="#e4bcc5">
+      <circle class="spin" cx="170" cy="170" r="160" stroke-width="2" stroke-dasharray="2 12"/>
+      <circle cx="170" cy="170" r="130" stroke-width="1" opacity=".6"/>
+      <circle cx="170" cy="170" r="100" stroke-width="1" opacity=".5"/>
+      <path d="M50 170 Q170 70 290 170 Q170 270 50 170Z" stroke-width="3"/>
+      <circle cx="170" cy="170" r="36" stroke-width="3"/>
+    </g>
+    <circle cx="170" cy="170" r="12" fill="#e4bcc5"/>
+  </svg>
+  <div class="wrap">
+    <div class="meta"><b>2026.12.09（三）</b><span>｜高雄・仁武</span><span>高雄市仁武區鳳仁路231號（三樓會議室）</span></div>
+    <h1>聯盟動物醫院<br>眼科實作課</h1>
+    <div class="tags">眼科設備原理 ／ 病例分享 ／ 分組實作</div>
+  </div>
+</div>
+
+<nav class="toc" aria-label="頁面目錄"><div class="wrap">
+  <a href="#agenda">課程議程</a><a href="#faculty">講師</a><a href="#groups">下午分組</a><a href="#pets">動物小老師</a><a href="#signup">飲料・晚餐登記</a><a href="#prep">課前準備</a><a href="#materials">課程資料</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="agenda">
+  <div class="sec-h"><span class="no">01</span><h2>上午正課</h2><span class="aside">上午正課同步直播</span></div>
+  <div class="sheet">
+    <div class="row soft"><div class="t">09:15–09:30</div><div class="w"><b>報到</b><span>三樓會議室</span></div></div>
+    <div class="row"><div class="t">09:30–09:40</div><div class="w"><b>開場與課程介紹</b><span>開場時間暫定</span></div></div>
+    <div class="row hi"><div class="t">09:40–10:10</div><div class="w"><b>蔡文智醫師</b><span>眼科基本設備與原理：裂隙燈與眼底鏡</span></div></div>
+    <div class="row"><div class="t">10:10–10:40</div><div class="w"><b>鄭涵潔醫師</b><span>從病例出發，透過完整眼科檢查釐清診斷</span></div></div>
+    <div class="row soft"><div class="t">10:40–10:50</div><div class="w"><b>休息</b></div></div>
+    <div class="row"><div class="t">10:50–11:20</div><div class="w"><b>張祐維醫師</b><span>家醫科看眼睛不心虛！掌握犬貓紅眼的鑑別路徑與處方分歧</span></div></div>
+    <div class="row"><div class="t">11:20–11:50</div><div class="w"><b>黃筠文醫師</b><span>見微知著：角膜病灶背後的臨床思考</span></div></div>
+    <div class="row"><div class="t">11:50–12:00</div><div class="w"><b>綜合問答</b></div></div>
+    <div class="row soft"><div class="t">12:00–13:00</div><div class="w"><b>午餐休息</b><span>飲料約 12:30 送達會議室，請先在下方登記口味</span></div></div>
+  </div>
+
+  <div class="sec-h" style="margin-top:28px"><span class="no">02</span><h2>下午分組實作</h2></div>
+  <div class="pm"><div class="t">13:00–17:00</div><div><b>眼科設備實作與練習</b><span>裂隙燈與眼底鏡分組操作，由助教與動物小老師協助練習。分組輪站細節見下方。</span></div></div>
+
+  <div class="sec-h" style="margin-top:28px"><span class="no">03</span><h2>晚上聚餐</h2><span class="chip">暫定</span></div>
+  <div class="sheet">
+    <div class="row"><div class="t">17:30–19:30</div><div class="w"><b>課後聚餐</b><span>地點與費用確認後公布在這裡，想參加請在下方登記</span></div></div>
+  </div>
+</section>
+
+<section id="faculty">
+  <div class="sec-h"><span class="no">04</span><h2>講師介紹</h2></div>
+  <div class="lead-card">
+    <div class="monogram" aria-hidden="true">蔡</div>
+    <div>
+      <span class="badge">眼科實作顧問老師</span>
+      <h3>蔡文智<small>醫師</small></h3>
+      <ul>
+        <li>智遇動物醫院創辦人暨小動物眼科臨床醫師</li>
+        <li>曾任遠見眼科動物醫院首屆院長暨眼科主治醫師</li>
+        <li>台灣獸醫眼科醫學會第二至第五屆理事</li>
+        <li>國立臺灣大學獸醫臨床研究所碩士</li>
+        <li>聯盟動物醫院教育中心醫療顧問</li>
+      </ul>
+      <div class="topic"><b>眼科基本設備與原理：裂隙燈與眼底鏡</b><br><span style="color:var(--muted)">從儀器原理到操作，練習觀察眼前節與眼底。</span></div>
+    </div>
+  </div>
+  <h3 style="font:900 20px var(--display);color:var(--wine-ink);margin:26px 0 0">聯盟眼科團隊｜臨床病例分享</h3>
+  <div class="cases">
+    <div class="case"><div><h4>鄭涵潔醫師</h4><div class="k">完整眼科檢查</div></div><div class="q"><b>從病例出發，透過完整眼科檢查釐清診斷</b><span>如何安排檢查順序，並把各項發現串成診斷線索？</span></div></div>
+    <div class="case"><div><h4>張祐維醫師</h4><div class="k">犬貓紅眼</div></div><div class="q"><b>家醫科看眼睛不心虛！掌握犬貓紅眼的鑑別路徑與處方分歧</b><span>同樣是紅眼，哪些發現會改變鑑別方向與處方選擇？</span></div></div>
+    <div class="case"><div><h4>黃筠文醫師</h4><div class="k">角膜病灶</div></div><div class="q"><b>見微知著：角膜病灶背後的臨床思考</b><span>從角膜病灶的細微變化，思考下一步該確認什麼。</span></div></div>
+  </div>
+</section>
+
+<section id="groups">
+  <div class="sec-h"><span class="no">05</span><h2>下午分組實作</h2><span class="aside">8 位學員分 A／B／C 三組</span></div>
+  <p class="lead">三個實作站同時進行，每 30 分鐘換站。前半場與後半場由不同的動物小老師協助，所以每一站你都會練到兩次、看到兩隻不同的眼睛。</p>
+  <div class="stations">
+    <div class="st"><span class="n">第 ① 站</span><h3>裂隙燈・眼前節</h3><p>眼瞼、結膜、角膜、前房、水晶體。練習光帶寬窄、角度與放大倍率的切換。</p><div class="tas">助教：<b>黃筠文醫師</b></div></div>
+    <div class="st"><span class="n">第 ② 站</span><h3>眼底鏡・眼底</h3><p>直接與間接眼底鏡操作，找視神經盤、血管與毯部，練習描述眼底所見。</p><div class="tas">助教：<b>張祐維醫師</b></div></div>
+    <div class="st"><span class="n">第 ③ 站</span><h3>完整眼科檢查流程</h3><p>照《聯盟動物醫院眼科檢查表》的順序：後照明、PLR、威嚇反應、STT、眼壓、螢光染色。</p><div class="tas">助教：<b>鄭涵潔醫師</b></div></div>
+  </div>
+  <p class="lead" style="margin-top:12px">全場巡站指導：<b style="color:var(--ink)">蔡文智醫師</b></p>
+  <div class="groups">
+    <div class="grp"><span class="g gA">A</span><div><b>A 組</b><span>林孟穎醫師・明菊馨醫師・鄭畬心醫師</span></div></div>
+    <div class="grp"><span class="g gB">B</span><div><b>B 組</b><span>謝珮瑜醫師・徐昀醫師・羅雅云醫師</span></div></div>
+    <div class="grp"><span class="g gC">C</span><div><b>C 組</b><span>劉家伶醫師・李文君醫師</span></div></div>
+  </div>
+
+  <div class="grid-wrap">
+    <table class="rot">
+      <thead><tr><th>時間</th><th>① 裂隙燈</th><th>② 眼底鏡</th><th>③ 完整檢查流程</th></tr></thead>
+      <tbody>
+        <tr class="sess"><td colspan="4">前半場　小老師：麻油・賓賓・霸告</td></tr>
+        <tr class="band"><td class="time">13:00–13:15</td><td colspan="3">報到分組、小老師入場適應、保定與安全說明</td></tr>
+        <tr><td class="time">13:15–13:45</td><td><span class="g gA">A</span><span class="pet">麻油</span></td><td><span class="g gB">B</span><span class="pet">賓賓</span></td><td><span class="g gC">C</span><span class="pet">霸告</span></td></tr>
+        <tr><td class="time">13:45–14:15</td><td><span class="g gC">C</span><span class="pet">麻油</span></td><td><span class="g gA">A</span><span class="pet">賓賓</span></td><td><span class="g gB">B</span><span class="pet">霸告</span></td></tr>
+        <tr><td class="time">14:15–14:45</td><td><span class="g gB">B</span><span class="pet">麻油</span></td><td><span class="g gC">C</span><span class="pet">賓賓</span></td><td><span class="g gA">A</span><span class="pet">霸告</span></td></tr>
+        <tr class="band"><td class="time">14:45–15:10</td><td colspan="3">休息・前半場小老師下課、後半場小老師入場適應</td></tr>
+        <tr class="sess"><td colspan="4">後半場　小老師：湯圓・ㄅㄚˇㄅㄨ</td></tr>
+        <tr><td class="time">15:10–15:40</td><td><span class="g gA">A</span><span class="pet">湯圓</span></td><td><span class="g gB">B</span><span class="pet">ㄅㄚˇㄅㄨ</span></td><td><span class="g gC">C</span><span class="pet">檢查表演練＋技能確認</span></td></tr>
+        <tr><td class="time">15:40–16:10</td><td><span class="g gC">C</span><span class="pet">湯圓</span></td><td><span class="g gA">A</span><span class="pet">ㄅㄚˇㄅㄨ</span></td><td><span class="g gB">B</span><span class="pet">檢查表演練＋技能確認</span></td></tr>
+        <tr><td class="time">16:10–16:40</td><td><span class="g gB">B</span><span class="pet">湯圓</span></td><td><span class="g gC">C</span><span class="pet">ㄅㄚˇㄅㄨ</span></td><td><span class="g gA">A</span><span class="pet">檢查表演練＋技能確認</span></td></tr>
+        <tr class="band"><td class="time">16:40–17:00</td><td colspan="3">綜合回饋、頒發小老師感謝狀、大合照</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rules">
+    <div><b>動物福利優先</b>　每隻小老師每回合實際操作累計不超過 15 分鐘，其餘時間學員輪流觀看與討論。</div>
+    <div><b>隨時可以暫停</b>　小老師出現緊張、甩頭、瞇眼或想離開時，由助教決定休息或結束，不勉強。</div>
+    <div><b>熟齡小老師</b>　ㄅㄚˇㄅㄨ 14 歲，裂隙燈與眼底鏡用較低光強度、縮短照射時間。</div>
+    <div><b>散瞳與點藥</b>　是否散瞳、使用螢光染劑，由蔡文智醫師現場評估並事先取得飼主同意。</div>
+  </div>
+</section>
+
+<section id="pets">
+  <div class="sec-h"><span class="no">06</span><h2>動物小老師</h2><span class="aside">謝謝毛孩與家長的協助</span></div>
+  <div class="pets" id="petList"></div>
+</section>
+
+<section id="signup">
+  <div class="sec-h"><span class="no">07</span><h2>午餐飲料・晚上聚餐登記</h2><span class="aside">請在 12/7（一）18:00 前填寫</span></div>
+  <div class="plan" style="margin-bottom:14px">
+    <div class="card"><h3>中午飲料</h3><p>由教育中心統一訂購，<b>12:30 送到三樓會議室</b>，下午實作前補充一下。</p><p>甜度冰塊照你填的做，不需要也請選「不用幫我訂」。</p></div>
+    <div class="card"><h3>晚上聚餐 <span class="chip">暫定</span></h3><p><b>17:30</b> 課程結束後一起吃飯，講師與助教都會參加。</p><p>地點、費用確認後公布在議程區；有素食或過敏請寫在備註。</p></div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <h3>我的登記</h3>
+      <form id="f" novalidate>
+        <div class="f3" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
+          <label for="fName">姓名<input id="fName" name="name" maxlength="20" required placeholder="例：王小明"></label>
+          <label for="fBranch">院區<input id="fBranch" name="branch" maxlength="20" placeholder="例：仁武院"></label>
+        </div>
+        <label for="fDrink">飲料
+          <select id="fDrink" name="drink">
+            <option value="不用幫我訂">不用幫我訂</option>
+            <option>紅茶</option><option>綠茶</option><option>四季春青茶</option><option>烏龍茶</option>
+            <option>奶茶</option><option>珍珠奶茶</option><option>紅茶拿鐵</option><option>檸檬綠茶</option><option>美式咖啡</option>
+          </select>
+        </label>
+        <div class="f3">
+          <label for="fSugar">甜度<select id="fSugar" name="sugar"><option>正常糖</option><option>少糖</option><option selected>半糖</option><option>微糖</option><option>無糖</option></select></label>
+          <label for="fIce">冰塊<select id="fIce" name="ice"><option>正常冰</option><option selected>少冰</option><option>微冰</option><option>去冰</option><option>溫</option><option>熱</option></select></label>
+          <span></span>
+        </div>
+        <div>
+          <div style="font-size:14px;color:var(--muted);font-weight:500;margin-bottom:6px">晚上聚餐</div>
+          <div class="seg" role="radiogroup" aria-label="晚上聚餐">
+            <label for="d1"><input type="radio" id="d1" name="dinner" value="參加">參加</label>
+            <label for="d2"><input type="radio" id="d2" name="dinner" value="不參加" checked>不參加</label>
+            <label for="d3"><input type="radio" id="d3" name="dinner" value="還不確定">還不確定</label>
+          </div>
+        </div>
+        <label for="fNote">備註（素食、過敏、其他）<input id="fNote" name="note" maxlength="60"></label>
+        <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><button id="save" type="submit" disabled>送出登記</button><span class="status" id="st">連線中…</span></div>
+      </form>
+    </div>
+    <div class="card" id="lineCard" hidden>
+      <h3>怎麼登記</h3>
+      <p class="empty" style="margin:0 0 10px">填好左邊的表單，按「複製登記文字」，再貼到課程 LINE 群組，就完成登記。要改口味重新複製一次貼上即可。</p>
+      <textarea id="lineText" rows="4" readonly aria-label="登記文字" placeholder="按下按鈕後，登記文字會出現在這裡"></textarea>
+    </div>
+    <div class="card" id="tallyCard">
+      <h3>目前登記狀況</h3>
+      <div class="big"><div><b id="nAll">–</b>人已登記</div><div><b id="nDrink">–</b>杯飲料</div><div><b id="nDinner">–</b>人聚餐</div></div>
+      <ul class="tally" id="tally"><li class="empty">還沒有人登記，你可以當第一個。</li></ul>
+    </div>
+  </div>
+  <div class="card admin" id="admin" hidden>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h3>完整名單（只有主辦方看得到這個區塊）</h3><button class="ghost" id="copy" type="button">複製訂單文字</button></div>
+    <div style="overflow-x:auto"><table><thead><tr><th>姓名</th><th>院區</th><th>飲料</th><th>聚餐</th><th>備註</th></tr></thead><tbody id="adminRows"></tbody></table></div>
+    <textarea id="copyBox" rows="6" hidden readonly style="margin-top:10px"></textarea>
+  </div>
+</section>
+
+<section id="prep">
+  <div class="sec-h"><span class="no">08</span><h2>課前準備</h2></div>
+  <div class="plan">
+    <div class="card"><h3>請帶</h3><ul class="check"><li>筆燈或手電筒</li><li>筆記用具（下午會發檢查表）</li><li>手機（拍裂隙燈與眼底影像練習用）</li><li>自己院內想討論的眼科病例照片 <small>（選帶）</small></li></ul></div>
+    <div class="card"><h3>實作會用到的檢查項目</h3><ul class="check"><li>後照明 Retroillumination</li><li>瞳孔光反射 PLR <small>直接／間接</small></li><li>威嚇反應 Menace</li><li>淚液試驗 STT <small>mm/60s</small></li><li>眼壓 Tonometry <small>mmHg</small></li><li>螢光染色 Fluorescein</li><li>前房混濁 Aqueous flare</li><li>角膜／晶體前後囊／眼底示意圖</li></ul></div>
+  </div>
+</section>
+
+<section id="materials">
+  <div class="sec-h"><span class="no">09</span><h2>課程資料</h2><span class="aside">課後陸續上傳</span></div>
+  <div class="mats">
+    <div class="mat"><div><b>眼科基本設備與原理：裂隙燈與眼底鏡</b><span>蔡文智醫師</span></div><span class="soon">講義整理中</span></div>
+    <div class="mat"><div><b>從病例出發，透過完整眼科檢查釐清診斷</b><span>鄭涵潔醫師</span></div><span class="soon">講義整理中</span></div>
+    <div class="mat"><div><b>家醫科看眼睛不心虛！犬貓紅眼的鑑別路徑與處方分歧</b><span>張祐維醫師</span></div><span class="soon">講義整理中</span></div>
+    <div class="mat"><div><b>見微知著：角膜病灶背後的臨床思考</b><span>黃筠文醫師</span></div><span class="soon">講義整理中</span></div>
+    <div class="mat"><div><b>聯盟動物醫院 眼科檢查表</b><span>下午實作使用，現場發放紙本</span></div><span class="soon">現場發放</span></div>
+    <div class="mat"><div><b>上午直播錄影</b><span>課後提供回放</span></div><span class="soon">課後提供</span></div>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap">聯盟獸醫教育中心 Alliance Education Center ｜ 高雄市仁武區鳳仁路231號（三樓會議室）｜ 上午病例與設備課程｜下午分組實作</div></footer>
+
+<script>
+const PETS = [
+  {n:"麻油", age:"8 歲", slot:"前半場 13:00–15:00"},
+  {n:"賓賓", age:"10 歲", slot:"前半場 13:00–15:00"},
+  {n:"霸告", age:"4 歲 10 個月", slot:"前半場 13:00–15:00"},
+  {n:"湯圓", age:"2 歲", slot:"後半場 15:00–17:00"},
+  {n:"ㄅㄚˇㄅㄨ", age:"14 歲", slot:"後半場 15:00–17:00"},
+];
+const pawSvg = '<svg class="paw" viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><ellipse cx="6" cy="9" rx="2.2" ry="2.8"/><ellipse cx="10" cy="5.5" rx="2.2" ry="2.8"/><ellipse cx="14.5" cy="5.5" rx="2.2" ry="2.8"/><ellipse cx="18.5" cy="9" rx="2.2" ry="2.8"/><path d="M12 11c-3.5 0-6.5 4.5-6.5 7 0 2 1.8 2.6 3.4 2.2 1.2-.3 2-.8 3.1-.8s1.9.5 3.1.8c1.6.4 3.4-.2 3.4-2.2 0-2.5-3-7-6.5-7z"/></g></svg>';
+const pl = document.getElementById("petList");
+PETS.forEach(p => {
+  const d = document.createElement("div"); d.className = "pc";
+  d.innerHTML = pawSvg + '<span class="nm"></span><span class="age"></span><span class="slot"></span>';
+  d.querySelector(".nm").textContent = p.n; d.querySelector(".age").textContent = p.age; d.querySelector(".slot").textContent = p.slot;
+  pl.appendChild(d);
+});
+
+// days to go
+(function(){
+  const t = new Date("2026-12-09T09:30:00+08:00"), now = new Date();
+  const d = Math.ceil((t - now) / 864e5), el = document.getElementById("days");
+  if (d > 0) { el.textContent = ""; el.append("距離開課 "); const b = document.createElement("b"); b.textContent = d; el.append(b, " 天"); }
+  else if (d > -1) el.textContent = "今天上課！";
+})();
+
+// signup
+const $ = id => document.getElementById(id);
+const st = $("st"), btn = $("save"), f = $("f");
+const setSt = (msg, cls) => { st.textContent = msg; st.className = "status" + (cls ? " " + cls : ""); };
+const FALLBACK = "這個檢視無法登記，請登入 claude.ai 後重新開啟，或直接在 LINE 群組告訴工作人員。";
+let rows = [];
+
+function render(){
+  const drinks = rows.filter(r => r.drink && r.drink !== "不用幫我訂");
+  const dinner = rows.filter(r => r.dinner === "參加");
+  $("nAll").textContent = rows.length; $("nDrink").textContent = drinks.length; $("nDinner").textContent = dinner.length;
+  const counts = {};
+  drinks.forEach(r => { const k = `${r.drink}（${r.sugar}・${r.ice}）`; counts[k] = (counts[k] || 0) + 1; });
+  const ul = $("tally"); ul.replaceChildren();
+  const keys = Object.keys(counts).sort((a,b) => counts[b] - counts[a]);
+  if (!keys.length) { const li = document.createElement("li"); li.className = "empty"; li.textContent = rows.length ? "目前登記的人都不需要飲料。" : "還沒有人登記，你可以當第一個。"; ul.append(li); }
+  keys.forEach(k => { const li = document.createElement("li"); const s = document.createElement("span"); s.textContent = k; const b = document.createElement("b"); b.textContent = counts[k] + " 杯"; li.append(s, b); ul.append(li); });
+  const tb = $("adminRows"); tb.replaceChildren();
+  rows.slice().sort((a,b) => String(a.branch||"").localeCompare(String(b.branch||""))).forEach(r => {
+    const tr = document.createElement("tr");
+    [r.name, r.branch, r.drink === "不用幫我訂" ? "—" : `${r.drink} ${r.sugar} ${r.ice}`, r.dinner, r.note].forEach(v => { const td = document.createElement("td"); td.textContent = v || ""; tr.append(td); });
+    tb.append(tr);
+  });
+  $("copyBox").value = "【12/9 眼科實作課 飲料】共 " + drinks.length + " 杯\n" + keys.map(k => `${k} × ${counts[k]}`).join("\n") +
+    "\n\n【晚上聚餐】參加 " + dinner.length + " 人：" + dinner.map(r => r.name).join("、") +
+    (dinner.some(r => r.note) ? "\n備註：" + dinner.filter(r => r.note).map(r => `${r.name}（${r.note}）`).join("、") : "");
+}
+
+$("copy").addEventListener("click", async () => {
+  const box = $("copyBox"); box.hidden = false;
+  try { await navigator.clipboard.writeText(box.value); $("copy").textContent = "已複製"; setTimeout(() => $("copy").textContent = "複製訂單文字", 1600); }
+  catch { box.focus(); box.select(); }
+});
+
+function formData(){
+  return {
+    name: $("fName").value.trim(), branch: $("fBranch").value.trim(), drink: $("fDrink").value, sugar: $("fSugar").value, ice: $("fIce").value,
+    dinner: f.querySelector("input[name=dinner]:checked")?.value || "不參加", note: $("fNote").value.trim()
+  };
+}
+
+// 沒有 claude.ai 登入（公開網站）：改成產生文字貼到 LINE 群組
+function copyMode(){
+  $("tallyCard").hidden = true; $("lineCard").hidden = false;
+  btn.textContent = "複製登記文字"; btn.disabled = false; setSt("");
+  f.addEventListener("submit", async e => {
+    e.preventDefault();
+    const d = formData();
+    if (!d.name) { setSt("請填姓名，方便現場發飲料。", "err"); $("fName").focus(); return; }
+    const txt = `【12/9 眼科實作課登記】${d.name}${d.branch ? "（" + d.branch + "）" : ""}\n飲料：${d.drink === "不用幫我訂" ? "不用" : `${d.drink} ${d.sugar} ${d.ice}`}\n晚上聚餐：${d.dinner}${d.note ? "\n備註：" + d.note : ""}`;
+    const box = $("lineText"); box.value = txt;
+    try { await navigator.clipboard.writeText(txt); setSt("已複製，請貼到課程 LINE 群組。", "ok"); }
+    catch { box.focus(); box.select(); setSt("請長按或按 ⌘C 複製上面的文字，貼到 LINE 群組。", "ok"); }
+  });
+}
+
+(async () => {
+  if (!window.claude?.use) { copyMode(); return; }
+  const db = await window.claude.use("db").catch(() => null);
+  const user = db ? await window.claude.use("user").catch(() => null) : null;
+  if (!db || !user) { copyMode(); return; }
+  const me = await user.id();
+  if (!me) { copyMode(); return; }
+  const col = db.collection("signups"), ref = col.doc(me);
+
+  const timer = setTimeout(() => setSt("暫時連不上登記資料，稍後再試。", "err"), 10000);
+  col.onSnapshot(snap => {
+    if (!snap.metadata.fromCache) clearTimeout(timer);
+    rows = snap.docs.map(d => d.data() || {}).filter(r => typeof r.name === "string");
+    render();
+  }, () => { clearTimeout(timer); setSt("讀取登記資料失敗，請重新整理頁面。", "err"); });
+
+  try {
+    const mine = await ref.get();
+    if (mine.exists) {
+      const r = mine.data();
+      $("fName").value = r.name || ""; $("fBranch").value = r.branch || "";
+      $("fDrink").value = r.drink || "不用幫我訂"; $("fSugar").value = r.sugar || "半糖"; $("fIce").value = r.ice || "少冰";
+      const radio = f.querySelector(`input[name=dinner][value="${["參加","不參加","還不確定"].includes(r.dinner) ? r.dinner : "不參加"}"]`); if (radio) radio.checked = true;
+      $("fNote").value = r.note || "";
+      btn.textContent = "更新登記"; setSt("你已經登記過了，可以直接修改後更新。", "ok");
+    } else setSt("");
+  } catch { setSt(""); }
+  btn.disabled = false;
+
+  if (await user.canEdit().catch(() => false)) $("admin").hidden = false;
+
+  f.addEventListener("submit", async e => {
+    e.preventDefault();
+    const name = $("fName").value.trim();
+    if (!name) { setSt("請填姓名，方便現場發飲料。", "err"); $("fName").focus(); return; }
+    btn.disabled = true; setSt("送出中…");
+    const data = {
+      name, branch: $("fBranch").value.trim(), drink: $("fDrink").value, sugar: $("fSugar").value, ice: $("fIce").value,
+      dinner: f.querySelector("input[name=dinner]:checked")?.value || "不參加", note: $("fNote").value.trim(), updatedAt: Date.now()
+    };
+    try { await ref.set(data); btn.textContent = "更新登記"; setSt("已登記，要改隨時回來更新。", "ok"); }
+    catch (err) { setSt(err?.code === "permission_denied" || err?.code === "not_granted" ? "你目前只有檢視權限，請在 LINE 群組告訴工作人員你的飲料。" : "送出失敗，請再試一次。", "err"); }
+    btn.disabled = false;
+  });
+})();
+</script>
+
+</body>
+</html>
